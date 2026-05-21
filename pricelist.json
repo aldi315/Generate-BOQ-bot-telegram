@@ -1,0 +1,887 @@
+{
+  "videotron_indoor": [
+    {
+      "model": "P1.25",
+      "spesifikasi": "Modul 320x160; Pixel 256x128 *Hongsheng",
+      "brightness": "500nits",
+      "refresh_rate": "3840hz",
+      "price": 60900000
+    },
+    {
+      "model": "P1.25",
+      "spesifikasi": "Modul 320x160; Pixel 256x128 *Nationstar",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 103700000
+    },
+    {
+      "model": "P1.25",
+      "spesifikasi": "Modul 320x160; Pixel 256x128 *Hongsheng Flexibel",
+      "brightness": "500nits",
+      "refresh_rate": "3840hz",
+      "price": 99500000
+    },
+    {
+      "model": "P1.25",
+      "spesifikasi": "Modul 320x160; Pixel 256x128 *Hongsheng GOB",
+      "brightness": "500nits",
+      "refresh_rate": "3840hz",
+      "price": 98000000
+    },
+    {
+      "model": "P1.538",
+      "spesifikasi": "Modul 320x160; Pixel 208x104 *Hongsheng",
+      "brightness": "500nits",
+      "refresh_rate": "3840hz",
+      "price": 43800000
+    },
+    {
+      "model": "P1.538",
+      "spesifikasi": "Modul 320x160; Pixel 208x104 *Nationstar",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 96400000
+    },
+    {
+      "model": "P1.538",
+      "spesifikasi": "Modul 320x160; Pixel 208x104 *Hongsheng Flexibel",
+      "brightness": "500nits",
+      "refresh_rate": "3840hz",
+      "price": 78000000
+    },
+    {
+      "model": "P1.538",
+      "spesifikasi": "Modul 320x160; Pixel 208x104 *Hongsheng GOB",
+      "brightness": "500nits",
+      "refresh_rate": "3840hz",
+      "price": 59800000
+    },
+    {
+      "model": "P1.86",
+      "spesifikasi": "Modul 320x160; Pixel 172x86 *Hongsheng",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 30900000
+    },
+    {
+      "model": "P1.86",
+      "spesifikasi": "Modul 320x160; Pixel 172x86 *Nationstar",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 64700000
+    },
+    {
+      "model": "P1.86",
+      "spesifikasi": "Modul 320x160; Pixel 172x86 *Hongsheng Flexibel",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 40700000
+    },
+    {
+      "model": "P1.86",
+      "spesifikasi": "Modul 320x160; Pixel 172x86 *Hongsheng GOB",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 38700000
+    },
+    {
+      "model": "P2",
+      "spesifikasi": "Modul 320x160; Pixel 160x80 *Hongsheng",
+      "brightness": "550nits",
+      "refresh_rate": "3840hz",
+      "price": 28000000
+    },
+    {
+      "model": "P2",
+      "spesifikasi": "Modul 320x160; Pixel 160x80 *Nationstar",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 62200000
+    },
+    {
+      "model": "P2",
+      "spesifikasi": "Modul 320x160; Pixel 160x80 *Hongsheng Flexibel",
+      "brightness": "550nits",
+      "refresh_rate": "3840hz",
+      "price": 35600000
+    },
+    {
+      "model": "P2",
+      "spesifikasi": "Modul 320x160; Pixel 160x80 *Hongsheng GOB",
+      "brightness": "550nits",
+      "refresh_rate": "3840hz",
+      "price": 36200000
+    },
+    {
+      "model": "P2.5",
+      "spesifikasi": "Modul 320x160; Pixel 128x64 *Hongsheng",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 20700000
+    },
+    {
+      "model": "P2.5",
+      "spesifikasi": "Modul 320x160; Pixel 128x64 *Nationstar",
+      "brightness": "700nits",
+      "refresh_rate": "3840hz",
+      "price": 39800000
+    },
+    {
+      "model": "P2.5",
+      "spesifikasi": "Modul 320x160; Pixel 128x64 *Hongsheng Flexibel",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 27100000
+    },
+    {
+      "model": "P2.5",
+      "spesifikasi": "Modul 320x160; Pixel 128x64 *Hongsheng GOB",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 39100000
+    },
+    {
+      "model": "P2.5",
+      "spesifikasi": "Kabinet Ukuran 720x400; Kabinet Pixel 288x160 / Modul Ukuran 360x200; Modul Pixel 144x80",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 67300000
+    },
+    {
+      "model": "P2.5",
+      "spesifikasi": "Modul Ukuran 360x200; Modul Pixel 144x80",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 51300000
+    },
+    {
+      "model": "P2.6",
+      "spesifikasi": "Kabinet Die Cast 500x500; Pixel 192x192 / Modul 250x250; Pixel 96x96",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 36900000
+    },
+    {
+      "model": "P2.6",
+      "spesifikasi": "Kabinet Die Cast 500x1000; Pixel 192x384 / Modul 250x250; Pixel 96x96",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 34000000
+    },
+    {
+      "model": "P2.6",
+      "spesifikasi": "Modul 250x250; Pixel 96x96 *Hongsheng",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 24000000
+    },
+    {
+      "model": "P2.6",
+      "spesifikasi": "Modul 250x250; Pixel 96x96 *Nationstar",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 4200000
+    },
+    {
+      "model": "P2.97",
+      "spesifikasi": "Kabinet Die Cast 500x500; Pixel 172x172 / Modul 250x250; Pixel 84x84",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 35300000
+    },
+    {
+      "model": "P2.97",
+      "spesifikasi": "Kabinet Die Cast 500x1000; Pixel 172x344 / Modul 250x250; Pixel 84x84",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 32500000
+    },
+    {
+      "model": "P2.97",
+      "spesifikasi": "Modul 250x250; Pixel 86x86 *Hongsheng",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 22500000
+    },
+    {
+      "model": "P2.97",
+      "spesifikasi": "Modul 250x250; Pixel 86x86 *Nationstar",
+      "brightness": "700nits",
+      "refresh_rate": "3840hz",
+      "price": 33600000
+    },
+    {
+      "model": "P3.076",
+      "spesifikasi": "Modul 320x160; Pixel 104x52 *Hongsheng",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 17100000
+    },
+    {
+      "model": "P3.076",
+      "spesifikasi": "Modul 320x160; Pixel 104x52 *Nationstar",
+      "brightness": "650nits",
+      "refresh_rate": "3840hz",
+      "price": 29800000
+    },
+    {
+      "model": "P3.076",
+      "spesifikasi": "Modul 320x160; Pixel 104x52 *Hongsheng Flexibel",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 25800000
+    },
+    {
+      "model": "P3.076",
+      "spesifikasi": "Modul 320x160; Pixel 104x52 *Hongsheng GOB NO MASKING",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 26500000
+    },
+    {
+      "model": "P3.3",
+      "spesifikasi": "Kabinet Ukuran 720x400; Kabinet Pixel 216x120 / Modul Ukuran 360x200; Modul Pixel 108x60",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 53100000
+    },
+    {
+      "model": "P3.3",
+      "spesifikasi": "Modul Ukuran 360x200; Modul Pixel 108x60",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 37300000
+    },
+    {
+      "model": "P3.9",
+      "spesifikasi": "Kabinet Die Cast 500x500; Kabinet Pixel 128x128 / Modul 250x250; Modul Pixel 64x64",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 30700000
+    },
+    {
+      "model": "P3.9",
+      "spesifikasi": "Kabinet Die Cast 500x1000; Kabinet Pixel 128x256 / Modul 250x250; Modul Pixel 64x64",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 27800000
+    },
+    {
+      "model": "P3.9",
+      "spesifikasi": "Modul Ukuran 250x250; Modul Pixel 64x64 *Hongsheng",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 17800000
+    },
+    {
+      "model": "P3.9",
+      "spesifikasi": "Modul Ukuran 250x250; Modul Pixel 64x64 *Nationstar",
+      "brightness": "700nits",
+      "refresh_rate": "3840hz",
+      "price": 24200000
+    },
+    {
+      "model": "P4",
+      "spesifikasi": "Modul Ukuran 432x192; Modul Pixel 108x48",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 24700000
+    },
+    {
+      "model": "P4",
+      "spesifikasi": "Modul Ukuran 320x160; Modul Pixel 80x40 *Hongsheng",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 15100000
+    },
+    {
+      "model": "P4",
+      "spesifikasi": "Modul Ukuran 320x160; Modul Pixel 80x40 *Nationstar",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 26200000
+    }
+  ],
+  "videotron_outdoor": [
+    {
+      "model": "P2.5",
+      "spesifikasi": "Kabinet Ukuran 960x960; Kabinet Pixel 384x384 / Modul Ukuran 320x160; Modul Pixel 128x64 *Hongsheng",
+      "brightness": "4500nits",
+      "refresh_rate": "3840hz",
+      "price": 59500000
+    },
+    {
+      "model": "P2.5",
+      "spesifikasi": "Kabinet Ukuran 960x960; Kabinet Pixel 384x384 / Modul Ukuran 320x160; Modul Pixel 128x64 *Nationstar",
+      "brightness": "4500nits",
+      "refresh_rate": "3840hz",
+      "price": 83300000
+    },
+    {
+      "model": "P2.6",
+      "spesifikasi": "Kabinet Die Cast 500x500; Kabinet Pixel 192x192 / Modul Ukuran 250x250; Modul Pixel 96x96",
+      "brightness": "4000nits",
+      "refresh_rate": "3840hz",
+      "price": 56400000
+    },
+    {
+      "model": "P2.6",
+      "spesifikasi": "Kabinet Die Cast 500x1000; Kabinet Pixel 192x384 / Modul Ukuran 250x250; Modul Pixel 96x96",
+      "brightness": "4000nits",
+      "refresh_rate": "3840hz",
+      "price": 53300000
+    },
+    {
+      "model": "P2.97",
+      "spesifikasi": "Kabinet Die Cast 500x500; Kabinet Pixel 172x172 / Modul Ukuran 250x250; Modul Pixel 86x86",
+      "brightness": "4000nits",
+      "refresh_rate": "3840hz",
+      "price": 45800000
+    },
+    {
+      "model": "P2.97",
+      "spesifikasi": "Kabinet Die Cast 500x1000; Kabinet Pixel 172x344 / Modul Ukuran 250x250; Modul Pixel 86x86",
+      "brightness": "4000nits",
+      "refresh_rate": "3840hz",
+      "price": 42900000
+    },
+    {
+      "model": "P3.9",
+      "spesifikasi": "Kabinet Die Cast 500x500; Kabinet Pixel 128x128 / Modul Ukuran 250x250; Modul Pixel 64x64",
+      "brightness": "4000nits",
+      "refresh_rate": "3840hz",
+      "price": 35300000
+    },
+    {
+      "model": "P3.9",
+      "spesifikasi": "Kabinet Die Cast 500x1000; Kabinet Pixel 128x256 / Modul Ukuran 250x250; Modul Pixel 64x64",
+      "brightness": "4000nits",
+      "refresh_rate": "3840hz",
+      "price": 32500000
+    },
+    {
+      "model": "P4",
+      "spesifikasi": "Kabinet Ukuran 960x960; Kabinet Pixel 240x240 / Modul Ukuran 320x160; Modul Pixel 80x40 *Hongsheng",
+      "brightness": "5000nits",
+      "refresh_rate": "3840hz",
+      "price": 31800000
+    },
+    {
+      "model": "P4",
+      "spesifikasi": "Kabinet Ukuran 960x960; Kabinet Pixel 240x240 / Modul Ukuran 320x160; Modul Pixel 80x40 *Nationstar",
+      "brightness": "5000nits",
+      "refresh_rate": "3840hz",
+      "price": 38000000
+    },
+    {
+      "model": "P5",
+      "spesifikasi": "Kabinet Ukuran 960x960; Kabinet Pixel 192x192 / Modul Ukuran 320x160; Modul Pixel 64x32 *Hongsheng",
+      "brightness": "5000nits",
+      "refresh_rate": "3840hz",
+      "price": 27800000
+    },
+    {
+      "model": "P5",
+      "spesifikasi": "Kabinet Ukuran 960x960; Kabinet Pixel 192x192 / Modul Ukuran 320x160; Modul Pixel 64x32 *Nationstar",
+      "brightness": "5000nits",
+      "refresh_rate": "3840hz",
+      "price": 33100000
+    },
+    {
+      "model": "P6.67",
+      "spesifikasi": "Kabinet Ukuran 960x960; Kabinet Pixel 144x144 / Modul Ukuran 320x160; Modul Pixel 48x24 *Hongsheng",
+      "brightness": "5000nits",
+      "refresh_rate": "3840hz",
+      "price": 26900000
+    },
+    {
+      "model": "P6.67",
+      "spesifikasi": "Kabinet Ukuran 960x960; Kabinet Pixel 144x144 / Modul Ukuran 320x160; Modul Pixel 48x24 *Nationstar",
+      "brightness": "5000nits",
+      "refresh_rate": "3840hz",
+      "price": 30900000
+    },
+    {
+      "model": "P8",
+      "spesifikasi": "Kabinet Ukuran 960x960; Kabinet Pixel 120x120 / Modul Ukuran 320x160; Modul Pixel 40x20 *Hongsheng",
+      "brightness": "5000nits",
+      "refresh_rate": "3840hz",
+      "price": 27600000
+    },
+    {
+      "model": "P8",
+      "spesifikasi": "Kabinet Ukuran 960x960; Kabinet Pixel 120x120 / Modul Ukuran 320x160; Modul Pixel 40x20 *Nationstar",
+      "brightness": "5000nits",
+      "refresh_rate": "3840hz",
+      "price": 29100000
+    },
+    {
+      "model": "P10",
+      "spesifikasi": "Kabinet Ukuran 960x960; Kabinet Pixel 96x96 / Modul Ukuran 320x160; Modul Pixel 32x16 *Hongsheng",
+      "brightness": "5000nits",
+      "refresh_rate": "3840hz",
+      "price": 21400000
+    },
+    {
+      "model": "P10",
+      "spesifikasi": "Kabinet Ukuran 960x960; Kabinet Pixel 96x96 / Modul Ukuran 320x160; Modul Pixel 32x16 *Nationstar",
+      "brightness": "5000nits",
+      "refresh_rate": "3840hz",
+      "price": 24500000
+    }
+  ],
+  "videotron_indoor_cob": [
+    {
+      "model": "P0.93",
+      "spesifikasi": "Kabinet Ukuran 600 x 337,5 mm; Kabinet Pixel 640 x 360 / Modul Ukuran 150 x 168,75 mm; Modul Pixel 160 x 180",
+      "brightness": "800nits",
+      "refresh_rate": "3840hz",
+      "price": 225600000
+    },
+    {
+      "model": "P1.25",
+      "spesifikasi": "Kabinet Ukuran 600 x 337,5 mm; Kabinet Pixel 480 x 270 / Modul Ukuran 150 x 168,75 mm; Modul Pixel 120 x 135",
+      "brightness": "800nits",
+      "refresh_rate": "3840hz",
+      "price": 121600000
+    },
+    {
+      "model": "P1.56",
+      "spesifikasi": "Kabinet Ukuran 600 x 337,5 mm; Pixel 384 x 216 / Modul Ukuran 150 x 168,75 mm; Pixel 96 x 108",
+      "brightness": "800nits",
+      "refresh_rate": "3840hz",
+      "price": 107800000
+    }
+  ],
+  "videoprocessor": [
+    {
+      "name": "Video Processor MVB4S",
+      "price": 10900000,
+      "resolution": 2300000
+    },
+    {
+      "name": "Video Processor MVB4S Pro",
+      "price": 13500000,
+      "resolution": 2600000
+    },
+    {
+      "name": "Video Processor MVB6S",
+      "price": 25100000,
+      "resolution": 3900000
+    },
+    {
+      "name": "Video Processor MVB8S",
+      "price": 31300000,
+      "resolution": 5200000
+    },
+    {
+      "name": "Video Processor MVB10E",
+      "price": 46800000,
+      "resolution": 6500000
+    },
+    {
+      "name": "Video Processor MVB12E",
+      "price": 53100000,
+      "resolution": 7800000
+    },
+    {
+      "name": "Video Processor MVB20E",
+      "price": 77800000,
+      "resolution": 13000000
+    },
+    {
+      "name": "NO Processor",
+      "price": 0,
+      "resolution": 0
+    }
+  ],
+  "Bracket_Indoor": [
+    {
+      "name": "Bracket Videotron indoor (Frame Alumunium)",
+      "price": 1500000
+    },
+    {
+      "name": "Bracket Videotron indoor (Frame kayu lapis tacosheet)",
+      "price": 3000000
+    }
+  ],
+  "Bracket_Outdoor": [
+    {
+      "name": "Bracket (Floor Standing ) Videotron Outdoor ",
+      "price": 7500000
+    },
+    {
+      "name": "Bracket (Wall Mount ) Videotron Outdoor ",
+      "price": 5500000
+    }
+  ],
+  "videowall": [
+    {
+      "series": "High Brightness",
+      "size": "55inch",
+      "model": "VW.55-35.LH",
+      "brightness": 700,
+      "bezel": "3.5mm",
+      "resolution": "1920x1080",
+      "price": 41700000
+    },
+    {
+      "series": "High Brightness",
+      "size": "55inch",
+      "model": "VW.55-18.LH",
+      "brightness": 700,
+      "bezel": "1.8mm",
+      "resolution": "1920x1080",
+      "price": 53700000
+    },
+    {
+      "series": "High Brightness",
+      "size": "55inch",
+      "model": "VW.55-08.LH",
+      "brightness": 700,
+      "bezel": "0.88mm",
+      "resolution": "1920x1080",
+      "price": 75700000
+    },
+    {
+      "series": "Normal Brightness",
+      "size": "46inch",
+      "model": "VW.46-35.BL",
+      "brightness": 500,
+      "bezel": "3.5mm",
+      "resolution": "1920x1080",
+      "price": 31300000
+    },
+    {
+      "series": "Normal Brightness",
+      "size": "49inch",
+      "model": "VW.49-35.BL",
+      "brightness": 500,
+      "bezel": null,
+      "resolution": "1920x1080",
+      "price": 33700000
+    },
+    {
+      "series": "Normal Brightness",
+      "size": "55inch",
+      "model": "VW.55-35.BL",
+      "brightness": 500,
+      "bezel": null,
+      "resolution": "1920x1080",
+      "price": 35500000
+    },
+    {
+      "series": "Normal Brightness",
+      "size": "46inch",
+      "model": "VW.46-17.BL",
+      "brightness": 500,
+      "bezel": "1.7mm",
+      "resolution": "1920x1080",
+      "price": 38200000
+    },
+    {
+      "series": "Normal Brightness",
+      "size": "55inch",
+      "model": "VW.55-17.BL",
+      "brightness": 500,
+      "bezel": null,
+      "resolution": "1920x1080",
+      "price": 40600000
+    },
+    {
+      "series": "Normal Brightness",
+      "size": "46inch",
+      "model": "VW.46-08.BL",
+      "brightness": 500,
+      "bezel": "0.88mm",
+      "resolution": "1920x1080",
+      "price": 54700000
+    },
+    {
+      "series": "Normal Brightness",
+      "size": "55inch",
+      "model": "VW.55-08.BL",
+      "brightness": 500,
+      "bezel": null,
+      "resolution": "1920x1080",
+      "price": 63700000
+    },
+    {
+      "series": "Normal Brightness",
+      "size": "65inch",
+      "model": "VW.65-35.BL",
+      "brightness": 500,
+      "bezel": "3.5mm",
+      "resolution": "3840x2160",
+      "price": 67100000
+    }
+  ],
+  "accessories_videowall": [
+    {
+      "category": "Bracket",
+      "item": "Bracket Pop in - out",
+      "spec": "Pop in pop out",
+      "price": 5770000
+    },
+    {
+      "category": "Bracket",
+      "item": "Bracket Wallmounted Standard (included)",
+      "spec": "Wallmounted Standard",
+      "price": 0
+    },
+    {
+      "category": "HDMI Matrix",
+      "item": "4x4 HDMI Matrix",
+      "spec": "Max resolution 1920x1200@60Hz, EDID, HDCP, RS-232 control",
+      "input": 4,
+      "output": 4,
+      "price": 9480000
+    },
+    {
+      "category": "HDMI Matrix",
+      "item": "8x8 HDMI Matrix",
+      "spec": "Max resolution 1920x1200@60Hz, EDID, HDCP, RS-232 control",
+      "input": 8,
+      "output": 8,
+      "price": 15760000
+    },
+    {
+      "category": "HDMI Matrix",
+      "item": "8x16 HDMI Matrix",
+      "spec": "Max resolution 1920x1200@60Hz, EDID, HDCP, RS-232 control",
+      "input": 8,
+      "output": 16,
+      "price": 25140000
+    },
+    {
+      "category": "HDMI Matrix",
+      "item": "16x16 HDMI Matrix",
+      "spec": "Max resolution 1920x1200@60Hz, EDID, HDCP, RS-232 control",
+      "input": 16,
+      "output": 16,
+      "price": 29260000
+    },
+    {
+      "category": "HDMI Matrix",
+      "item": "8x24 HDMI Matrix",
+      "spec": "Max resolution 1920x1200@60Hz, EDID, HDCP, RS-232 control",
+      "input": 8,
+      "output": 24,
+      "price": 41720000
+    },
+    {
+      "category": "Video Processor Software Base",
+      "item": "Video Processor Software Base 4 Output",
+      "spec": "Include Surface Tablet Windows + PC",
+      "output": 4,
+      "price": 202400000
+    },
+    {
+      "category": "Video Processor Software Base",
+      "item": "Video Processor Software Base 6 Output",
+      "spec": "Include Surface Tablet Windows + PC",
+      "output": 6,
+      "price": 212700000
+    },
+    {
+      "category": "Video Processor Software Base",
+      "item": "Video Processor Software Base 8 Output",
+      "spec": "Include Surface Tablet Windows + PC",
+      "output": 8,
+      "price": 224130000
+    },
+    {
+      "category": "Video Processor Software Base",
+      "item": "Video Processor Software Base 12 Output",
+      "spec": "Include Surface Tablet Windows + PC",
+      "output": 12,
+      "price": 247000000
+    },
+    {
+      "category": "Video Processor Software Base",
+      "item": "Video Processor Software Base 16 Output",
+      "spec": "Include Surface Tablet Windows + PC",
+      "output": 16,
+      "price": 269860000
+    },
+    {
+      "category": "Video Processor Software Base",
+      "item": "Video Processor Software Base 20 Output",
+      "spec": "Cascade Processor, Include Surface Tablet Windows + PC",
+      "output": 20,
+      "price": 303030000
+    },
+    {
+      "category": "Video Processor Software Base",
+      "item": "Video Processor Software Base 24 Output",
+      "spec": "Cascade Processor, Include Surface Tablet Windows + PC",
+      "output": 24,
+      "price": 327030000
+    },
+    {
+      "category": "Video Processor Software Base",
+      "item": "Video Processor Software Base 32 Output",
+      "spec": "Cascade Processor, Include Surface Tablet Windows + PC",
+      "output": 32,
+      "price": 373890000
+    },
+    {
+      "category": "Video Processor Software Base",
+      "item": "Video Processor Software Base 36 Output",
+      "spec": "Cascade Processor, Include Surface Tablet Windows + PC",
+      "output": 36,
+      "price": 396760000
+    },
+    {
+      "category": "Video Processor Software Base",
+      "item": "Video Processor Software Base 48 Output",
+      "spec": "Cascade Processor, Include Surface Tablet Windows + PC",
+      "output": 48,
+      "price": 467620000
+    },
+    {
+      "category": "Video Processor KS Base",
+      "item": "Video Processor KS Base 4x4",
+      "spec": "No feature, Hotswap card, FPGA Architecture",
+      "input": 4,
+      "output": 4,
+      "price": 34720000
+    },
+    {
+      "category": "Video Processor KS Base",
+      "item": "Video Processor KS Base 4x8",
+      "spec": "No feature, Hotswap card, FPGA Architecture",
+      "input": 4,
+      "output": 8,
+      "price": 54390000
+    },
+    {
+      "category": "Video Processor KS Base",
+      "item": "Video Processor KS Base 8x8",
+      "spec": "No feature, Hotswap card, FPGA Architecture",
+      "input": 8,
+      "output": 8,
+      "price": 65620000
+    },
+    {
+      "category": "Video Processor KS Base",
+      "item": "Video Processor KS Base 8x12",
+      "spec": "No feature, Hotswap card, FPGA Architecture",
+      "input": 8,
+      "output": 12,
+      "price": 81790000
+    },
+    {
+      "category": "Video Processor KS Base",
+      "item": "Video Processor KS Base 8x16",
+      "spec": "No feature, Hotswap card, FPGA Architecture",
+      "input": 8,
+      "output": 16,
+      "price": 97960000
+    },
+    {
+      "category": "Video Processor KS Base",
+      "item": "Video Processor KS Base 16x16",
+      "spec": "No feature, Hotswap card, FPGA Architecture",
+      "input": 16,
+      "output": 16,
+      "price": 137200000
+    },
+    {
+      "category": "Video Processor KS Lite",
+      "item": "Video Processor KS Lite 4x4",
+      "spec": "Web control, Hotswap card, FPGA Architecture",
+      "input": 4,
+      "output": 4,
+      "price": 39660000
+    },
+    {
+      "category": "Video Processor KS Lite",
+      "item": "Video Processor KS Lite 4x8",
+      "spec": "Web control, Hotswap card, FPGA Architecture",
+      "input": 4,
+      "output": 8,
+      "price": 59540000
+    },
+    {
+      "category": "Video Processor KS Lite",
+      "item": "Video Processor KS Lite 8x8",
+      "spec": "Web control, Hotswap card, FPGA Architecture",
+      "input": 8,
+      "output": 8,
+      "price": 70460000
+    },
+    {
+      "category": "Video Processor KS Lite",
+      "item": "Video Processor KS Lite 8x12",
+      "spec": "Web control, Hotswap card, FPGA Architecture",
+      "input": 8,
+      "output": 12,
+      "price": 86730000
+    },
+    {
+      "category": "Video Processor KS Lite",
+      "item": "Video Processor KS Lite 8x16",
+      "spec": "Web control, Hotswap card, FPGA Architecture",
+      "input": 8,
+      "output": 16,
+      "price": 102900000
+    },
+    {
+      "category": "Video Processor KS Lite",
+      "item": "Video Processor KS Lite 16x16",
+      "spec": "Web control, Hotswap card, FPGA Architecture",
+      "input": 16,
+      "output": 16,
+      "price": 142040000
+    },
+    {
+      "category": "Video Processor KS Pro",
+      "item": "Video Processor KS Pro 4x4",
+      "spec": "Web control, monitoring, Hotswap card, FPGA Architecture",
+      "input": 4,
+      "output": 4,
+      "price": 88480000
+    },
+    {
+      "category": "Video Processor KS Pro",
+      "item": "Video Processor KS Pro 4x8",
+      "spec": "Web control, monitoring, Hotswap card, FPGA Architecture",
+      "input": 4,
+      "output": 8,
+      "price": 110420000
+    },
+    {
+      "category": "Video Processor KS Pro",
+      "item": "Video Processor KS Pro 8x8",
+      "spec": "Web control, monitoring, Hotswap card, FPGA Architecture",
+      "input": 8,
+      "output": 8,
+      "price": 122780000
+    },
+    {
+      "category": "Video Processor KS Pro",
+      "item": "Video Processor KS Pro 8x12",
+      "spec": "Web control, monitoring, Hotswap card, FPGA Architecture",
+      "input": 8,
+      "output": 12,
+      "price": 140700000
+    },
+    {
+      "category": "Video Processor KS Pro",
+      "item": "Video Processor KS Pro 8x16",
+      "spec": "Web control, monitoring, Hotswap card, FPGA Architecture",
+      "input": 8,
+      "output": 16,
+      "price": 158730000
+    },
+    {
+      "category": "Video Processor KS Pro",
+      "item": "Video Processor KS Pro 16x16",
+      "spec": "Web control, monitoring, Hotswap card, FPGA Architecture",
+      "input": 16,
+      "output": 16,
+      "price": 202190000
+    }
+  ]
+}
