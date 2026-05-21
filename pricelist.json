@@ -1,0 +1,943 @@
+{
+  "videotron_indoor": [
+    {
+      "model": "P1.25",
+      "spesifikasi": "*Hongsheng",
+      "module_size": "320x160",
+      "module_pixel": "256x128",
+      "brightness": "500nits",
+      "refresh_rate": "3840hz",
+      "price": 60200000
+    },
+    {
+      "model": "P1.25",
+      "spesifikasi": "*Hongsheng Flexibel",
+      "module_size": "320x160",
+      "module_pixel": "256x128",
+      "brightness": "500nits",
+      "refresh_rate": "3840hz",
+      "price": 99500000
+    },
+    {
+      "model": "P1.25",
+      "spesifikasi": "*Hongsheng GOB",
+      "module_size": "320x160",
+      "module_pixel": "256x128",
+      "brightness": "500nits",
+      "refresh_rate": "3840hz",
+      "price": 80200000
+    },
+    {
+      "model": "P1.538",
+      "spesifikasi": "*Hongsheng",
+      "module_size": "320x160",
+      "module_pixel": "208x104",
+      "brightness": "500nits",
+      "refresh_rate": "3840hz",
+      "price": 49600000
+    },
+    {
+      "model": "P1.538",
+      "spesifikasi": "*Hongsheng Flexibel",
+      "module_size": "320x160",
+      "module_pixel": "208x104",
+      "brightness": "500nits",
+      "refresh_rate": "3840hz",
+      "price": 78000000
+    },
+    {
+      "model": "P1.538",
+      "spesifikasi": "*Hongsheng GOB",
+      "module_size": "320x160",
+      "module_pixel": "208x104",
+      "brightness": "500nits",
+      "refresh_rate": "3840hz",
+      "price": 59800000
+    },
+    {
+      "model": "P1.86",
+      "spesifikasi": "*Hongsheng",
+      "module_size": "320x160",
+      "module_pixel": "172x86",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 36500000
+    },
+    {
+      "model": "P1.86",
+      "spesifikasi": "*Hongsheng Flexibel",
+      "module_size": "320x160",
+      "module_pixel": "172x86",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 40700000
+    },
+    {
+      "model": "P1.86",
+      "spesifikasi": "*Hongsheng GOB",
+      "module_size": "320x160",
+      "module_pixel": "172x86",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 47800000
+    },
+    {
+      "model": "P2",
+      "spesifikasi": "*Hongsheng",
+      "module_size": "320x160",
+      "module_pixel": "160x80",
+      "brightness": "550nits",
+      "refresh_rate": "3840hz",
+      "price": 30700000
+    },
+    {
+      "model": "P2",
+      "spesifikasi": "*Hongsheng Flexibel",
+      "module_size": "320x160",
+      "module_pixel": "160x80",
+      "brightness": "550nits",
+      "refresh_rate": "3840hz",
+      "price": 35600000
+    },
+    {
+      "model": "P2",
+      "spesifikasi": "*Hongsheng GOB",
+      "module_size": "320x160",
+      "module_pixel": "160x80",
+      "brightness": "550nits",
+      "refresh_rate": "3840hz",
+      "price": 42000000
+    },
+    {
+      "model": "P2.5",
+      "spesifikasi": "*Hongsheng",
+      "module_size": "320x160",
+      "module_pixel": "128x64",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 24200000
+    },
+    {
+      "model": "P2.5",
+      "spesifikasi": "*Hongsheng Flexibel",
+      "module_size": "320x160",
+      "module_pixel": "128x64",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 27100000
+    },
+    {
+      "model": "P2.5",
+      "spesifikasi": "*Hongsheng GOB",
+      "module_size": "320x160",
+      "module_pixel": "128x64",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 35600000
+    },
+    {
+      "model": "P2.5",
+      "spesifikasi": "",
+      "module_size": "360x200",
+      "module_pixel": "144x80",
+      "cabinet_size": "720x400",
+      "cabinet_pixel": "288x160",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 67300000
+    },
+    {
+      "model": "P2.5",
+      "spesifikasi": "",
+      "module_size": "360x200",
+      "module_pixel": "144x80",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 51300000
+    },
+    {
+      "model": "P2.6",
+      "spesifikasi": "Kabinet Die Cast 500x500",
+      "module_size": "250x250",
+      "module_pixel": "96x96",
+      "cabinet_size": "500x500",
+      "cabinet_pixel": "192x192",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 37800000
+    },
+    {
+      "model": "P2.6",
+      "spesifikasi": "Kabinet Die Cast 500x1000",
+      "module_size": "250x250",
+      "module_pixel": "96x96",
+      "cabinet_size": "500x1000",
+      "cabinet_pixel": "192x384",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 34900000
+    },
+    {
+      "model": "P2.6",
+      "spesifikasi": "*Hongsheng",
+      "module_size": "250x250",
+      "module_pixel": "96x96",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 24900000
+    },
+    {
+      "model": "P2.97",
+      "spesifikasi": "Kabinet Die Cast 500x500",
+      "module_size": "250x250",
+      "module_pixel": "84x84",
+      "cabinet_size": "500x500",
+      "cabinet_pixel": "172x172",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 35800000
+    },
+    {
+      "model": "P2.97",
+      "spesifikasi": "Kabinet Die Cast 500x1000",
+      "module_size": "250x250",
+      "module_pixel": "84x84",
+      "cabinet_size": "500x1000",
+      "cabinet_pixel": "172x344",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 32900000
+    },
+    {
+      "model": "P2.97",
+      "spesifikasi": "*Hongsheng",
+      "module_size": "250x250",
+      "module_pixel": "86x86",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 22900000
+    },
+    {
+      "model": "P3.076",
+      "spesifikasi": "*Hongsheng",
+      "module_size": "320x160",
+      "module_pixel": "104x52",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 16300000
+    },
+    {
+      "model": "P3.076",
+      "spesifikasi": "*Hongsheng Flexibel",
+      "module_size": "320x160",
+      "module_pixel": "104x52",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 25800000
+    },
+    {
+      "model": "P3.076",
+      "spesifikasi": "*Hongsheng GOB NO MASKING",
+      "module_size": "320x160",
+      "module_pixel": "104x52",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 27600000
+    },
+    {
+      "model": "P3.3",
+      "spesifikasi": "",
+      "module_size": "360x200",
+      "module_pixel": "108x60",
+      "cabinet_size": "720x400",
+      "cabinet_pixel": "216x120",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 53100000
+    },
+    {
+      "model": "P3.3",
+      "spesifikasi": "",
+      "module_size": "360x200",
+      "module_pixel": "108x60",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 37300000
+    },
+    {
+      "model": "P3.9",
+      "spesifikasi": "Kabinet Die Cast 500x500",
+      "module_size": "250x250",
+      "module_pixel": "64x64",
+      "cabinet_size": "500x500",
+      "cabinet_pixel": "128x128",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 30500000
+    },
+    {
+      "model": "P3.9",
+      "spesifikasi": "Kabinet Die Cast 500x1000",
+      "module_size": "250x250",
+      "module_pixel": "64x64",
+      "cabinet_size": "500x1000",
+      "cabinet_pixel": "128x256",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 27600000
+    },
+    {
+      "model": "P3.9",
+      "spesifikasi": "*Hongsheng",
+      "module_size": "250x250",
+      "module_pixel": "64x64",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 17600000
+    },
+    {
+      "model": "P4",
+      "spesifikasi": "",
+      "module_size": "432x192",
+      "module_pixel": "108x48",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 24700000
+    },
+    {
+      "model": "P4",
+      "spesifikasi": "*Hongsheng",
+      "module_size": "320x160",
+      "module_pixel": "80x40",
+      "brightness": "600nits",
+      "refresh_rate": "3840hz",
+      "price": 15600000
+    }
+  ],
+  "videotron_outdoor": [
+    {
+      "model": "P2.5",
+      "spesifikasi": "*Hongsheng",
+      "cabinet_size": "960x960",
+      "cabinet_pixel": "384x384",
+      "module_size": "320x160",
+      "module_pixel": "128x64",
+      "brightness": "4500nits",
+      "refresh_rate": "3840hz",
+      "price": 52400000
+    },
+    {
+      "model": "P2.6",
+      "spesifikasi": "Kabinet Die Cast 500x500",
+      "cabinet_size": "500x500",
+      "cabinet_pixel": "192x192",
+      "module_size": "250x250",
+      "module_pixel": "96x96",
+      "brightness": "4000nits",
+      "refresh_rate": "3840hz",
+      "price": 56400000
+    },
+    {
+      "model": "P2.6",
+      "spesifikasi": "Kabinet Die Cast 500x1000",
+      "cabinet_size": "500x1000",
+      "cabinet_pixel": "192x384",
+      "module_size": "250x250",
+      "module_pixel": "96x96",
+      "brightness": "4000nits",
+      "refresh_rate": "3840hz",
+      "price": 53300000
+    },
+    {
+      "model": "P2.97",
+      "spesifikasi": "Kabinet Die Cast 500x500",
+      "cabinet_size": "500x500",
+      "cabinet_pixel": "172x172",
+      "module_size": "250x250",
+      "module_pixel": "86x86",
+      "brightness": "4000nits",
+      "refresh_rate": "3840hz",
+      "price": 45800000
+    },
+    {
+      "model": "P2.97",
+      "spesifikasi": "Kabinet Die Cast 500x1000",
+      "cabinet_size": "500x1000",
+      "cabinet_pixel": "172x344",
+      "module_size": "250x250",
+      "module_pixel": "86x86",
+      "brightness": "4000nits",
+      "refresh_rate": "3840hz",
+      "price": 42900000
+    },
+    {
+      "model": "P3.9",
+      "spesifikasi": "Kabinet Die Cast 500x500",
+      "cabinet_size": "500x500",
+      "cabinet_pixel": "128x128",
+      "module_size": "250x250",
+      "module_pixel": "64x64",
+      "brightness": "4000nits",
+      "refresh_rate": "3840hz",
+      "price": 35300000
+    },
+    {
+      "model": "P3.9",
+      "spesifikasi": "Kabinet Die Cast 500x1000",
+      "cabinet_size": "500x1000",
+      "cabinet_pixel": "128x256",
+      "module_size": "250x250",
+      "module_pixel": "64x64",
+      "brightness": "4000nits",
+      "refresh_rate": "3840hz",
+      "price": 32500000
+    },
+    {
+      "model": "P4",
+      "spesifikasi": "*Hongsheng",
+      "cabinet_size": "960x960",
+      "cabinet_pixel": "240x240",
+      "module_size": "320x160",
+      "module_pixel": "80x40",
+      "brightness": "5000nits",
+      "refresh_rate": "3840hz",
+      "price": 31400000
+    },
+    {
+      "model": "P5",
+      "spesifikasi": "*Hongsheng",
+      "cabinet_size": "960x960",
+      "cabinet_pixel": "192x192",
+      "module_size": "320x160",
+      "module_pixel": "64x32",
+      "brightness": "5000nits",
+      "refresh_rate": "3840hz",
+      "price": 28200000
+    },
+    {
+      "model": "P6.67",
+      "spesifikasi": "*Hongsheng",
+      "cabinet_size": "960x960",
+      "cabinet_pixel": "144x144",
+      "module_size": "320x160",
+      "module_pixel": "48x24",
+      "brightness": "5000nits",
+      "refresh_rate": "3840hz",
+      "price": 28200000
+    },
+    {
+      "model": "P8",
+      "spesifikasi": "*Hongsheng",
+      "cabinet_size": "960x960",
+      "cabinet_pixel": "120x120",
+      "module_size": "320x160",
+      "module_pixel": "40x20",
+      "brightness": "5000nits",
+      "refresh_rate": "3840hz",
+      "price": 26000000
+    },
+    {
+      "model": "P10",
+      "spesifikasi": "*Hongsheng",
+      "cabinet_size": "960x960",
+      "cabinet_pixel": "96x96",
+      "module_size": "320x160",
+      "module_pixel": "32x16",
+      "brightness": "5000nits",
+      "refresh_rate": "3840hz",
+      "price": 23100000
+    }
+  ],
+  "videotron_indoor_cob": [
+    {
+      "model": "P0.93",
+      "spesifikasi": "",
+      "cabinet_size": "600x337.5",
+      "cabinet_pixel": "640x360",
+      "module_size": "150x168.75",
+      "module_pixel": "160x180",
+      "brightness": "800nits",
+      "refresh_rate": "3840hz",
+      "price": 225600000
+    },
+    {
+      "model": "P1.25",
+      "spesifikasi": "",
+      "cabinet_size": "600x337.5",
+      "cabinet_pixel": "480x270",
+      "module_size": "150x168.75",
+      "module_pixel": "120x135",
+      "brightness": "800nits",
+      "refresh_rate": "3840hz",
+      "price": 121600000
+    },
+    {
+      "model": "P1.56",
+      "spesifikasi": "",
+      "cabinet_size": "600x337.5",
+      "cabinet_pixel": "384x216",
+      "module_size": "150x168.75",
+      "module_pixel": "96x108",
+      "brightness": "800nits",
+      "refresh_rate": "3840hz",
+      "price": 107800000
+    }
+  ],
+  "videoprocessor": [
+    {
+      "name": "Video Processor MVB2S",
+      "price": 6400000,
+      "resolution": 1300000,
+      "spec": "Brand Mooncell;"
+    },
+    {
+      "name": "Video Processor MVB4S",
+      "price": 10900000,
+      "resolution": 2300000,
+      "spec": "Brand Mooncell;"
+    },
+    {
+      "name": "Video Processor MVB4S Pro",
+      "price": 13500000,
+      "resolution": 2600000,
+      "spec": "Brand Mooncell;"
+    },
+    {
+      "name": "Video Processor MVB6S",
+      "price": 25100000,
+      "resolution": 3900000,
+      "spec": "Brand Mooncell;"
+    },
+    {
+      "name": "Video Processor MVB8S",
+      "price": 37300000,
+      "resolution": 5200000,
+      "spec": "Brand Mooncell;"
+    },
+    {
+      "name": "Video Processor MVB10E",
+      "price": 46800000,
+      "resolution": 6500000,
+      "spec": "Brand Mooncell;"
+    },
+    {
+      "name": "Video Processor MVB12E",
+      "price": 53100000,
+      "resolution": 7800000,
+      "spec": "Brand Mooncell;"
+    },
+    {
+      "name": "Video Processor MVB20E",
+      "price": 77800000,
+      "resolution": 13000000,
+      "spec": "Brand Mooncell;"
+    },
+    {
+      "name": "Video Processor M32",
+      "price": 149850000,
+      "resolution": 20800000,
+      "spec": "Brand Mooncell;"
+    },
+    {
+      "name": "Video Processor M40",
+      "price": 172327500,
+      "resolution": 26000000,
+      "spec": "Brand Mooncell;"
+    },
+    {
+      "name": "NO Processor",
+      "price": 0,
+      "resolution": 0,
+      "spec": "No Processor"
+    }
+  ],
+  "Bracket_Indoor": [
+    {
+      "name": "Bracket Videotron indoor (Frame Alumunium)",
+      "price": 1500000
+    },
+    {
+      "name": "Bracket Videotron indoor (Frame kayu lapis tacosheet)",
+      "price": 3000000
+    }
+  ],
+  "Bracket_Outdoor": [
+    {
+      "name": "Bracket (Floor Standing ) Videotron Outdoor ",
+      "price": 7500000
+    },
+    {
+      "name": "Bracket (Wall Mount ) Videotron Outdoor ",
+      "price": 5500000
+    }
+  ],
+  "videowall": [
+    {
+      "series": "High Brightness",
+      "size": "55inch",
+      "model": "VW.55-35.LH",
+      "brightness": 700,
+      "bezel": "3.5mm",
+      "resolution": "1920x1080",
+      "price": 41700000
+    },
+    {
+      "series": "High Brightness",
+      "size": "55inch",
+      "model": "VW.55-18.LH",
+      "brightness": 700,
+      "bezel": "1.8mm",
+      "resolution": "1920x1080",
+      "price": 53700000
+    },
+    {
+      "series": "High Brightness",
+      "size": "55inch",
+      "model": "VW.55-08.LH",
+      "brightness": 700,
+      "bezel": "0.88mm",
+      "resolution": "1920x1080",
+      "price": 75700000
+    },
+    {
+      "series": "Normal Brightness",
+      "size": "46inch",
+      "model": "VW.46-35.BL",
+      "brightness": 500,
+      "bezel": "3.5mm",
+      "resolution": "1920x1080",
+      "price": 31300000
+    },
+    {
+      "series": "Normal Brightness",
+      "size": "49inch",
+      "model": "VW.49-35.BL",
+      "brightness": 500,
+      "bezel": null,
+      "resolution": "1920x1080",
+      "price": 33700000
+    },
+    {
+      "series": "Normal Brightness",
+      "size": "55inch",
+      "model": "VW.55-35.BL",
+      "brightness": 500,
+      "bezel": null,
+      "resolution": "1920x1080",
+      "price": 35500000
+    },
+    {
+      "series": "Normal Brightness",
+      "size": "46inch",
+      "model": "VW.46-17.BL",
+      "brightness": 500,
+      "bezel": "1.7mm",
+      "resolution": "1920x1080",
+      "price": 38200000
+    },
+    {
+      "series": "Normal Brightness",
+      "size": "55inch",
+      "model": "VW.55-17.BL",
+      "brightness": 500,
+      "bezel": null,
+      "resolution": "1920x1080",
+      "price": 40600000
+    },
+    {
+      "series": "Normal Brightness",
+      "size": "46inch",
+      "model": "VW.46-08.BL",
+      "brightness": 500,
+      "bezel": "0.88mm",
+      "resolution": "1920x1080",
+      "price": 54700000
+    },
+    {
+      "series": "Normal Brightness",
+      "size": "55inch",
+      "model": "VW.55-08.BL",
+      "brightness": 500,
+      "bezel": null,
+      "resolution": "1920x1080",
+      "price": 63700000
+    },
+    {
+      "series": "Normal Brightness",
+      "size": "65inch",
+      "model": "VW.65-35.BL",
+      "brightness": 500,
+      "bezel": "3.5mm",
+      "resolution": "3840x2160",
+      "price": 67100000
+    }
+  ],
+  "accessories_videowall": [
+    {
+      "category": "Bracket",
+      "item": "Bracket Pop in - out",
+      "spec": "Pop in pop out",
+      "price": 5770000
+    },
+    {
+      "category": "Bracket",
+      "item": "Bracket Wallmounted Standard (included)",
+      "spec": "Wallmounted Standard",
+      "price": 0
+    },
+    {
+      "category": "HDMI Matrix",
+      "item": "4x4 HDMI Matrix",
+      "spec": "Max resolution 1920x1200@60Hz, EDID, HDCP, RS-232 control",
+      "input": 4,
+      "output": 4,
+      "price": 9480000
+    },
+    {
+      "category": "HDMI Matrix",
+      "item": "8x8 HDMI Matrix",
+      "spec": "Max resolution 1920x1200@60Hz, EDID, HDCP, RS-232 control",
+      "input": 8,
+      "output": 8,
+      "price": 15760000
+    },
+    {
+      "category": "HDMI Matrix",
+      "item": "8x16 HDMI Matrix",
+      "spec": "Max resolution 1920x1200@60Hz, EDID, HDCP, RS-232 control",
+      "input": 8,
+      "output": 16,
+      "price": 25140000
+    },
+    {
+      "category": "HDMI Matrix",
+      "item": "16x16 HDMI Matrix",
+      "spec": "Max resolution 1920x1200@60Hz, EDID, HDCP, RS-232 control",
+      "input": 16,
+      "output": 16,
+      "price": 29260000
+    },
+    {
+      "category": "HDMI Matrix",
+      "item": "8x24 HDMI Matrix",
+      "spec": "Max resolution 1920x1200@60Hz, EDID, HDCP, RS-232 control",
+      "input": 8,
+      "output": 24,
+      "price": 41720000
+    },
+    {
+      "category": "Video Processor Software Base",
+      "item": "Video Processor Software Base 4 Output",
+      "spec": "Include Surface Tablet Windows + PC",
+      "output": 4,
+      "price": 202400000
+    },
+    {
+      "category": "Video Processor Software Base",
+      "item": "Video Processor Software Base 6 Output",
+      "spec": "Include Surface Tablet Windows + PC",
+      "output": 6,
+      "price": 212700000
+    },
+    {
+      "category": "Video Processor Software Base",
+      "item": "Video Processor Software Base 8 Output",
+      "spec": "Include Surface Tablet Windows + PC",
+      "output": 8,
+      "price": 224130000
+    },
+    {
+      "category": "Video Processor Software Base",
+      "item": "Video Processor Software Base 12 Output",
+      "spec": "Include Surface Tablet Windows + PC",
+      "output": 12,
+      "price": 247000000
+    },
+    {
+      "category": "Video Processor Software Base",
+      "item": "Video Processor Software Base 16 Output",
+      "spec": "Include Surface Tablet Windows + PC",
+      "output": 16,
+      "price": 269860000
+    },
+    {
+      "category": "Video Processor Software Base",
+      "item": "Video Processor Software Base 20 Output",
+      "spec": "Cascade Processor, Include Surface Tablet Windows + PC",
+      "output": 20,
+      "price": 303030000
+    },
+    {
+      "category": "Video Processor Software Base",
+      "item": "Video Processor Software Base 24 Output",
+      "spec": "Cascade Processor, Include Surface Tablet Windows + PC",
+      "output": 24,
+      "price": 327030000
+    },
+    {
+      "category": "Video Processor Software Base",
+      "item": "Video Processor Software Base 32 Output",
+      "spec": "Cascade Processor, Include Surface Tablet Windows + PC",
+      "output": 32,
+      "price": 373890000
+    },
+    {
+      "category": "Video Processor Software Base",
+      "item": "Video Processor Software Base 36 Output",
+      "spec": "Cascade Processor, Include Surface Tablet Windows + PC",
+      "output": 36,
+      "price": 396760000
+    },
+    {
+      "category": "Video Processor Software Base",
+      "item": "Video Processor Software Base 48 Output",
+      "spec": "Cascade Processor, Include Surface Tablet Windows + PC",
+      "output": 48,
+      "price": 467620000
+    },
+    {
+      "category": "Video Processor KS Base",
+      "item": "Video Processor KS Base 4x4",
+      "spec": "No feature, Hotswap card, FPGA Architecture",
+      "input": 4,
+      "output": 4,
+      "price": 34720000
+    },
+    {
+      "category": "Video Processor KS Base",
+      "item": "Video Processor KS Base 4x8",
+      "spec": "No feature, Hotswap card, FPGA Architecture",
+      "input": 4,
+      "output": 8,
+      "price": 54390000
+    },
+    {
+      "category": "Video Processor KS Base",
+      "item": "Video Processor KS Base 8x8",
+      "spec": "No feature, Hotswap card, FPGA Architecture",
+      "input": 8,
+      "output": 8,
+      "price": 65620000
+    },
+    {
+      "category": "Video Processor KS Base",
+      "item": "Video Processor KS Base 8x12",
+      "spec": "No feature, Hotswap card, FPGA Architecture",
+      "input": 8,
+      "output": 12,
+      "price": 81790000
+    },
+    {
+      "category": "Video Processor KS Base",
+      "item": "Video Processor KS Base 8x16",
+      "spec": "No feature, Hotswap card, FPGA Architecture",
+      "input": 8,
+      "output": 16,
+      "price": 97960000
+    },
+    {
+      "category": "Video Processor KS Base",
+      "item": "Video Processor KS Base 16x16",
+      "spec": "No feature, Hotswap card, FPGA Architecture",
+      "input": 16,
+      "output": 16,
+      "price": 137200000
+    },
+    {
+      "category": "Video Processor KS Lite",
+      "item": "Video Processor KS Lite 4x4",
+      "spec": "Web control, Hotswap card, FPGA Architecture",
+      "input": 4,
+      "output": 4,
+      "price": 39660000
+    },
+    {
+      "category": "Video Processor KS Lite",
+      "item": "Video Processor KS Lite 4x8",
+      "spec": "Web control, Hotswap card, FPGA Architecture",
+      "input": 4,
+      "output": 8,
+      "price": 59540000
+    },
+    {
+      "category": "Video Processor KS Lite",
+      "item": "Video Processor KS Lite 8x8",
+      "spec": "Web control, Hotswap card, FPGA Architecture",
+      "input": 8,
+      "output": 8,
+      "price": 70460000
+    },
+    {
+      "category": "Video Processor KS Lite",
+      "item": "Video Processor KS Lite 8x12",
+      "spec": "Web control, Hotswap card, FPGA Architecture",
+      "input": 8,
+      "output": 12,
+      "price": 86730000
+    },
+    {
+      "category": "Video Processor KS Lite",
+      "item": "Video Processor KS Lite 8x16",
+      "spec": "Web control, Hotswap card, FPGA Architecture",
+      "input": 8,
+      "output": 16,
+      "price": 102900000
+    },
+    {
+      "category": "Video Processor KS Lite",
+      "item": "Video Processor KS Lite 16x16",
+      "spec": "Web control, Hotswap card, FPGA Architecture",
+      "input": 16,
+      "output": 16,
+      "price": 142040000
+    },
+    {
+      "category": "Video Processor KS Pro",
+      "item": "Video Processor KS Pro 4x4",
+      "spec": "Web control, monitoring, Hotswap card, FPGA Architecture",
+      "input": 4,
+      "output": 4,
+      "price": 88480000
+    },
+    {
+      "category": "Video Processor KS Pro",
+      "item": "Video Processor KS Pro 4x8",
+      "spec": "Web control, monitoring, Hotswap card, FPGA Architecture",
+      "input": 4,
+      "output": 8,
+      "price": 110420000
+    },
+    {
+      "category": "Video Processor KS Pro",
+      "item": "Video Processor KS Pro 8x8",
+      "spec": "Web control, monitoring, Hotswap card, FPGA Architecture",
+      "input": 8,
+      "output": 8,
+      "price": 122780000
+    },
+    {
+      "category": "Video Processor KS Pro",
+      "item": "Video Processor KS Pro 8x12",
+      "spec": "Web control, monitoring, Hotswap card, FPGA Architecture",
+      "input": 8,
+      "output": 12,
+      "price": 140700000
+    },
+    {
+      "category": "Video Processor KS Pro",
+      "item": "Video Processor KS Pro 8x16",
+      "spec": "Web control, monitoring, Hotswap card, FPGA Architecture",
+      "input": 8,
+      "output": 16,
+      "price": 158730000
+    },
+    {
+      "category": "Video Processor KS Pro",
+      "item": "Video Processor KS Pro 16x16",
+      "spec": "Web control, monitoring, Hotswap card, FPGA Architecture",
+      "input": 16,
+      "output": 16,
+      "price": 202190000
+    }
+  ]
+}
